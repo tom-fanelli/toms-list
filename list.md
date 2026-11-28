@@ -23,3 +23,4 @@
 ## Games
 - [The Royal Game of Ur](https://stellarfactory.com/products/game-of-ur?variant=48041536487743&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&utm_campaign=gs-2020-08-23&utm_source=google&utm_medium=smart_campaign&gad_source=1&gad_campaignid=17510556163&gbraid=0AAAAACPi64ryLWObL5OQjsHJF-QN7RyA2&gclid=EAIaIQobChMIiOzwh6mnmAMV63FHAR2HizX_EAQYFiABEgJcM_D_BwE)
 - [Hive](https://a.co/d/0dKL5lJF)
+- Blokus Duo (Barnes and Noble carries this)
