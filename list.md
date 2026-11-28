@@ -13,7 +13,7 @@
 
 ## Home
 - [Cabinet lighting](https://a.co/d/0eBWatYL)
-- Queen bedsheets (white)
+- [Queen bedsheets (white)](https://www.bedbathandbeyond.com/Bedding-Bath/Pure-Beech-TENCEL-Modal-Jersey-Knit-Sheet-Set/41440145/product.html?option=85901684)
 
 ## Piano Books
 - [Randy Newman Anthology](https://www.alfred.com/products/randy-newman-anthology-00-pf9808?variant=44579223371912)
